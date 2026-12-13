@@ -115,6 +115,7 @@
 ### **Frontend & UI**
 <p>
   <img src="https://img.shields.io/badge/React-61dafb?style=for-the-badge&logo=react&logoColor=000" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" />
   <img src="https://img.shields.io/badge/Vite-936cff?style=for-the-badge&logo=vite&logoColor=white" />
   <img src="https://img.shields.io/badge/Tailwind%20CSS-38bdf8?style=for-the-badge&logo=tailwindcss&logoColor=white" />
   <img src="https://img.shields.io/badge/Redux%20Toolkit-764abc?style=for-the-badge&logo=redux&logoColor=white" />
@@ -122,9 +123,10 @@
 
 ### **Databases & Caching**
 <p>
-  <img src="https://img.shields.io/badge/MongoDB-47a248?style=for-the-badge&logo=mongodb&logoColor=white" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169e1?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" />
   <img src="https://img.shields.io/badge/Redis-dc382d?style=for-the-badge&logo=redis&logoColor=white" />
+  <img src="https://img.shields.io/badge/MongoDB-47a248?style=for-the-badge&logo=mongodb&logoColor=white" />
 </p>
 
 ### **Tools & DevOps**
@@ -149,72 +151,66 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><code>01</code> <a href="https://github.com/Raushankumar0720/digital-twin-autopilot">Digital Twin Autopilot</a></h3>
-      <p><b>Autonomous AI persona clone & telemetry console with real-time event flow</b></p>
+      <h3><code>01</code> <a href="https://github.com/Raushankumar0720/ticketforge">TicketForge</a></h3>
+      <p><b>Production event ticketing &amp; offline QR check-in SaaS with concurrency-safe inventory</b></p>
       <p>
-        <img src="https://img.shields.io/badge/React-61dafb?style=flat-square&logo=react&logoColor=black" />
-        <img src="https://img.shields.io/badge/Vite-936cff?style=flat-square&logo=vite&logoColor=white" />
-        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-        <img src="https://img.shields.io/badge/Groq%20LPU-f50057?style=flat-square" />
+        <img src="https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white" />
+        <img src="https://img.shields.io/badge/PostgreSQL-4169e1?style=flat-square&logo=postgresql&logoColor=white" />
+        <img src="https://img.shields.io/badge/Redis-dc382d?style=flat-square&logo=redis&logoColor=white" />
+        <img src="https://img.shields.io/badge/Razorpay-02042B?style=flat-square" />
       </p>
       <ul>
-        <li><b>Telemetry Dashboard</b>: Single-page React/Vite console designed with executive telemetry panels.</li>
-        <li><b>Low-Latency Inference</b>: Sub-second contextual persona replies powered by Groq LPU engine.</li>
-        <li><b>Event Automation</b>: Real-time background listener daemon with automated contact whitelisting.</li>
-        <li><b>Slang & Personality Dial</b>: Custom heuristic matching engine mimicking realistic conversational cadence.</li>
+        <li><b>Zero-Oversell Locking</b>: Postgres <code>FOR UPDATE</code> row locks + 10-minute BullMQ hold expirations.</li>
+        <li><b>Idempotent Payments</b>: Razorpay webhook verification with atomic claim &amp; conflict flagging.</li>
+        <li><b>Offline Gate Scanner</b>: IndexedDB-backed QR scanner with HMAC-SHA256 passes &amp; batch sync.</li>
       </ul>
-      <p align="right"><b><a href="https://github.com/Raushankumar0720/digital-twin-autopilot">View Repository →</a></b></p>
+      <p align="right"><b><a href="https://ticketforge-07.vercel.app">Live Demo ↗</a> &nbsp;•&nbsp; <a href="https://github.com/Raushankumar0720/ticketforge">Repo →</a></b></p>
     </td>
     <td width="50%" valign="top">
-      <h3><code>02</code> <a href="https://github.com/Raushankumar0720/amazon_orders_raushan_kumar">Amazon Orders Analytics Backend</a></h3>
-      <p><b>Production-grade e-commerce analytics backend with MongoDB aggregation pipelines</b></p>
+      <h3><code>02</code> <a href="https://github.com/Raushankumar0720/bynd">BYND</a></h3>
+      <p><b>No-code bidirectional sync engine connecting Excel, CRM &amp; invoices in real time</b></p>
       <p>
+        <img src="https://img.shields.io/badge/React-61dafb?style=flat-square&logo=react&logoColor=black" />
         <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" />
-        <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" />
         <img src="https://img.shields.io/badge/MongoDB-47a248?style=flat-square&logo=mongodb&logoColor=white" />
-        <img src="https://img.shields.io/badge/JWT-000?style=flat-square&logo=jsonwebtokens&logoColor=white" />
+        <img src="https://img.shields.io/badge/Redux-764abc?style=flat-square&logo=redux&logoColor=white" />
       </p>
       <ul>
-        <li><b>Scalable MVC Architecture</b>: Clean separation between routing, controllers, and data services.</li>
-        <li><b>Advanced Aggregations</b>: Multi-stage pipeline computing dynamic revenue, volume, and customer trends.</li>
-        <li><b>Query Engine</b>: Cursor-based pagination, multi-field filtering, and price-range sorting.</li>
-        <li><b>JWT Security</b>: Role-based authorization and centralized error handling middleware.</li>
+        <li><b>Bidirectional Sync</b>: Eliminates manual data entry across spreadsheets, CRM, and billing.</li>
+        <li><b>AI Field Mapping</b>: Automated schema alignment with deterministic conflict resolution.</li>
+        <li><b>Global Tax Compliance</b>: Built-in tax automation saving SMB teams 16+ hours/week.</li>
       </ul>
-      <p align="right"><b><a href="https://github.com/Raushankumar0720/amazon_orders_raushan_kumar">View Repository →</a></b></p>
+      <p align="right"><b><a href="https://bynd-omega.vercel.app">Live Demo ↗</a> &nbsp;•&nbsp; <a href="https://github.com/Raushankumar0720/bynd">Repo →</a></b></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><code>03</code> <a href="https://github.com/Raushankumar0720/UI-Intelligence-Engine">UI Intelligence Engine</a></h3>
-      <p><b>Analytical Design Ledger & AI Component Quality Simulator</b></p>
+      <h3><code>03</code> <a href="https://github.com/Raushankumar0720/digital-twin-autopilot">Digital Twin Autopilot</a></h3>
+      <p><b>🥈 2nd Place (HackSprint '26) — Autonomous AI persona clone across Telegram &amp; WhatsApp</b></p>
+      <p>
+        <img src="https://img.shields.io/badge/React-61dafb?style=flat-square&logo=react&logoColor=black" />
+        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+        <img src="https://img.shields.io/badge/Groq%20LPU-f50057?style=flat-square" />
+      </p>
+      <ul>
+        <li><b>Low-Latency Inference</b>: Sub-second contextual persona replies powered by Groq LPU &amp; RAG.</li>
+        <li><b>Tone &amp; Kill Switch</b>: Per-contact tone matching with a live dashboard &amp; instant Kill Switch.</li>
+      </ul>
+      <p align="right"><b><a href="https://res.cloudinary.com/dztrqgnkx/video/upload/v1786873147/WhatsApp_Video_2026-07-10_at_8.49.19_PM_1_un3epl.mp4">Demo Video ↗</a> &nbsp;•&nbsp; <a href="https://github.com/Raushankumar0720/digital-twin-autopilot">Repo →</a></b></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><code>04</code> <a href="https://github.com/Raushankumar0720/UI-Intelligence-Engine">UI Intelligence Engine</a></h3>
+      <p><b>Analytical Design Ledger &amp; AI Component Quality Simulator</b></p>
       <p>
         <img src="https://img.shields.io/badge/React-61dafb?style=flat-square&logo=react&logoColor=black" />
         <img src="https://img.shields.io/badge/Tailwind-38bdf8?style=flat-square&logo=tailwindcss&logoColor=white" />
-        <img src="https://img.shields.io/badge/AI%20Auditing-8B5CF6?style=flat-square" />
         <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" />
       </p>
       <ul>
-        <li><b>High-Fidelity AI Simulation</b>: Automated audit of generated components against elite engineering benchmarks.</li>
-        <li><b>Quality Scoring</b>: Comprehensive real-time analysis for Performance, Accessibility (a11y), and SEO.</li>
-        <li><b>Interactive Playground</b>: Instant visual feedback and export-ready clean component code generation.</li>
+        <li><b>Automated Audits</b>: Real-time scoring for Performance, Accessibility (a11y), and SEO.</li>
+        <li><b>Interactive Playground</b>: Instant visual feedback and export-ready clean component code.</li>
       </ul>
-      <p align="right"><b><a href="https://github.com/Raushankumar0720/UI-Intelligence-Engine">View Repository →</a></b></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><code>04</code> <a href="https://github.com/Raushankumar0720/raushan-portfolio">Engineering Portfolio Portal</a></h3>
-      <p><b>Curated interactive portfolio built with React 19, Framer Motion & Dynamic Design Systems</b></p>
-      <p>
-        <img src="https://img.shields.io/badge/React%2019-61dafb?style=flat-square&logo=react&logoColor=black" />
-        <img src="https://img.shields.io/badge/Framer%20Motion-0055FF?style=flat-square&logo=framer&logoColor=white" />
-        <img src="https://img.shields.io/badge/Vite-936cff?style=flat-square&logo=vite&logoColor=white" />
-        <img src="https://img.shields.io/badge/SEO%20Optimized-8B5CF6?style=flat-square" />
-      </p>
-      <ul>
-        <li><b>Multi-Theme Architecture</b>: 5 bespoke design palettes including Apple-inspired and Industrial themes.</li>
-        <li><b>Smooth Kinetic UI</b>: Hardware-accelerated transitions and interactive micro-animations.</li>
-        <li><b>Responsive & SEO Ready</b>: 100/100 Lighthouse benchmark targets and rich metadata schema.</li>
-      </ul>
-      <p align="right"><b><a href="https://github.com/Raushankumar0720/raushan-portfolio">View Repository →</a></b></p>
+      <p align="right"><b><a href="https://ui-intelligence-engine-nu.vercel.app/">Live Demo ↗</a> &nbsp;•&nbsp; <a href="https://github.com/Raushankumar0720/UI-Intelligence-Engine">Repo →</a></b></p>
     </td>
   </tr>
 </table>
@@ -268,19 +264,6 @@
 </p>
 
 I create in-depth video walkthroughs explaining intuition, data structure selection, and optimal time/space complexity analysis in C++.
-
-<table>
-  <tr>
-    <td width="50%">
-      <b>01</b> · <a href="https://www.youtube.com/watch?v=ent6qxj7iMU">Maximum Product of Two Elements — LeetCode 1464</a><br />
-      <b>02</b> · <a href="https://www.youtube.com/watch?v=aQgKRTbEdF0">Longest Common Prefix — LeetCode 14</a>
-    </td>
-    <td width="50%">
-      <b>03</b> · <a href="https://www.youtube.com/watch?v=GYDfeg3EBXU">Reverse Integer — LeetCode 7</a><br />
-      <b>04</b> · <a href="https://www.youtube.com/watch?v=2cBVYStPFNU">Median of Two Sorted Arrays — LeetCode 4</a>
-    </td>
-  </tr>
-</table>
 
 <!-- YOUTUBE-FEED:START -->
 - [LeetCode 1464 Maximum Product of Two Elements Strategy, Intuition &amp; Interview Walkthrough](https://www.youtube.com/watch?v=ent6qxj7iMU)
