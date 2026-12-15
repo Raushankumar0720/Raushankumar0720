@@ -225,8 +225,9 @@
 
 ### 🌍 Open Source Contributions (Merged PRs)
 - **Merged** · [`BerriAI/litellm#42887`](https://github.com/BerriAI/litellm/pull/42887) — `fix(llms): sanitize trailing slashes in provider get_complete_url`
+- **Merged** · [`accordproject/apap#357`](https://github.com/accordproject/apap/pull/357) — `fix(a2a): reject out-of-range int32 resource IDs and blank offset strings`
 - **Merged** · [`bilawalsidhu/gods-eye-view#722`](https://github.com/bilawalsidhu/gods-eye-view/pull/722) — `fix(live): return 502 and prevent caching on oversized track responses`
-- **Active Open PRs** · [`RocketChat/Rocket.Chat.ReactNative#7994`](https://github.com/RocketChat/Rocket.Chat.ReactNative/pull/7994), [`BerriAI/litellm#44009`](https://github.com/BerriAI/litellm/pull/44009), [`asyncapi/studio#1391`](https://github.com/asyncapi/studio/pull/1391), [`accordproject/apap#357`](https://github.com/accordproject/apap/pull/357)
+- **Active Open PRs** · [`RocketChat/Rocket.Chat.ReactNative#7994`](https://github.com/RocketChat/Rocket.Chat.ReactNative/pull/7994), [`BerriAI/litellm#44009`](https://github.com/BerriAI/litellm/pull/44009), [`asyncapi/studio#1391`](https://github.com/asyncapi/studio/pull/1391)
 
 <div align="center">
   <a href="https://github.com/Raushankumar0720">
