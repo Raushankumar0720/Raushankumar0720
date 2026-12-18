@@ -1,4 +1,4 @@
-<!-- Profile README for Raushan Kumar -->
+﻿<!-- Profile README for Raushan Kumar -->
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8E2DE2,50:4A00E0,100:3B82F6&height=220&section=header&text=RAUSHAN%20KUMAR&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%E2%80%A2%20Node.js%20%7C%20TypeScript%20%7C%20MERN%20%7C%20C%2B%2B%20(DSA)&descFontSize=17&descAlignY=58&descAlign=50&animation=fadeIn" width="100%" alt="Raushan Kumar Banner" />
@@ -32,15 +32,15 @@
   <img src="assets/brand/divider.svg" width="100%" height="12" alt="Divider" />
 </p>
 
-<!-- ═══════════════════════ SHORT VERSION ═══════════════════════ -->
+<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• SHORT VERSION â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
 <p align="left">
   <img src="assets/brand/h-short.svg?v=2" height="52" alt="The short version" />
 </p>
 
 <div align="center">
-  <img src="assets/code.svg" height="300" alt="class RaushanKumar — typed out" />
+  <img src="assets/code.svg" height="300" alt="class RaushanKumar â€” typed out" />
   &nbsp;&nbsp;
-  <img src="assets/animation.svg" height="300" alt="Raushan Kumar — live ASCII portrait" />
+  <img src="assets/animation.svg" height="300" alt="Raushan Kumar â€” live ASCII portrait" />
 </div>
 
 <br />
@@ -53,10 +53,10 @@
   <table align="center">
     <thead align="center">
       <tr>
-        <td><b>👀 Profile Views</b></td>
-        <td><b>👤 GitHub Followers</b></td>
-        <td><b>⭐ Total Stars</b></td>
-        <td><b>🧩 Problem Solving</b></td>
+        <td><b>ðŸ‘€ Profile Views</b></td>
+        <td><b>ðŸ‘¤ GitHub Followers</b></td>
+        <td><b>â­ Total Stars</b></td>
+        <td><b>ðŸ§© Problem Solving</b></td>
       </tr>
     </thead>
     <tbody align="center">
@@ -151,7 +151,7 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><code>01</code> <a href="https://github.com/Raushankumar0720/ticketforge">TicketForge</a></h3>
+      <h3><code>01</code> <a href="https://github.com/Raushankumar0720/tixlo">Tixlo</a></h3>
       <p><b>Production event ticketing &amp; offline QR check-in SaaS with concurrency-safe inventory</b></p>
       <p>
         <img src="https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white" />
@@ -164,7 +164,7 @@
         <li><b>Idempotent Payments</b>: Razorpay webhook verification with atomic claim &amp; conflict flagging.</li>
         <li><b>Offline Gate Scanner</b>: IndexedDB-backed QR scanner with HMAC-SHA256 passes &amp; batch sync.</li>
       </ul>
-      <p align="right"><b><a href="https://ticketforge-07.vercel.app">Live Demo ↗</a> &nbsp;•&nbsp; <a href="https://github.com/Raushankumar0720/ticketforge">Repo →</a></b></p>
+      <p align="right"><b><a href="https://tixlo.vercel.app">Live Demo â†—</a> &nbsp;â€¢&nbsp; <a href="https://github.com/Raushankumar0720/tixlo">Repo â†’</a></b></p>
     </td>
     <td width="50%" valign="top">
       <h3><code>02</code> <a href="https://github.com/Raushankumar0720/bynd">BYND</a></h3>
@@ -180,13 +180,13 @@
         <li><b>AI Field Mapping</b>: Automated schema alignment with deterministic conflict resolution.</li>
         <li><b>Global Tax Compliance</b>: Built-in tax automation saving SMB teams 16+ hours/week.</li>
       </ul>
-      <p align="right"><b><a href="https://bynd-omega.vercel.app">Live Demo ↗</a> &nbsp;•&nbsp; <a href="https://github.com/Raushankumar0720/bynd">Repo →</a></b></p>
+      <p align="right"><b><a href="https://bynd-omega.vercel.app">Live Demo â†—</a> &nbsp;â€¢&nbsp; <a href="https://github.com/Raushankumar0720/bynd">Repo â†’</a></b></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3><code>03</code> <a href="https://github.com/Raushankumar0720/digital-twin-autopilot">Digital Twin Autopilot</a></h3>
-      <p><b>🥈 2nd Place (HackSprint '26) — Autonomous AI persona clone across Telegram &amp; WhatsApp</b></p>
+      <p><b>ðŸ¥ˆ 2nd Place (HackSprint '26) â€” Autonomous AI persona clone across Telegram &amp; WhatsApp</b></p>
       <p>
         <img src="https://img.shields.io/badge/React-61dafb?style=flat-square&logo=react&logoColor=black" />
         <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
@@ -196,7 +196,7 @@
         <li><b>Low-Latency Inference</b>: Sub-second contextual persona replies powered by Groq LPU &amp; RAG.</li>
         <li><b>Tone &amp; Kill Switch</b>: Per-contact tone matching with a live dashboard &amp; instant Kill Switch.</li>
       </ul>
-      <p align="right"><b><a href="https://res.cloudinary.com/dztrqgnkx/video/upload/v1786873147/WhatsApp_Video_2026-07-10_at_8.49.19_PM_1_un3epl.mp4">Demo Video ↗</a> &nbsp;•&nbsp; <a href="https://github.com/Raushankumar0720/digital-twin-autopilot">Repo →</a></b></p>
+      <p align="right"><b><a href="https://res.cloudinary.com/dztrqgnkx/video/upload/v1786873147/WhatsApp_Video_2026-07-10_at_8.49.19_PM_1_un3epl.mp4">Demo Video â†—</a> &nbsp;â€¢&nbsp; <a href="https://github.com/Raushankumar0720/digital-twin-autopilot">Repo â†’</a></b></p>
     </td>
     <td width="50%" valign="top">
       <h3><code>04</code> <a href="https://github.com/Raushankumar0720/UI-Intelligence-Engine">UI Intelligence Engine</a></h3>
@@ -210,7 +210,7 @@
         <li><b>Automated Audits</b>: Real-time scoring for Performance, Accessibility (a11y), and SEO.</li>
         <li><b>Interactive Playground</b>: Instant visual feedback and export-ready clean component code.</li>
       </ul>
-      <p align="right"><b><a href="https://ui-intelligence-engine-nu.vercel.app/">Live Demo ↗</a> &nbsp;•&nbsp; <a href="https://github.com/Raushankumar0720/UI-Intelligence-Engine">Repo →</a></b></p>
+      <p align="right"><b><a href="https://ui-intelligence-engine-nu.vercel.app/">Live Demo â†—</a> &nbsp;â€¢&nbsp; <a href="https://github.com/Raushankumar0720/UI-Intelligence-Engine">Repo â†’</a></b></p>
     </td>
   </tr>
 </table>
@@ -223,11 +223,11 @@
   <img src="assets/brand/h-proof.svg?v=2" height="46" alt="Proof of Work" />
 </p>
 
-### 🌍 Open Source Contributions (Merged PRs)
-- **Merged** · [`BerriAI/litellm#42887`](https://github.com/BerriAI/litellm/pull/42887) — `fix(llms): sanitize trailing slashes in provider get_complete_url`
-- **Merged** · [`accordproject/apap#357`](https://github.com/accordproject/apap/pull/357) — `fix(a2a): reject out-of-range int32 resource IDs and blank offset strings`
-- **Merged** · [`bilawalsidhu/gods-eye-view#722`](https://github.com/bilawalsidhu/gods-eye-view/pull/722) — `fix(live): return 502 and prevent caching on oversized track responses`
-- **Active Open PRs** · [`RocketChat/Rocket.Chat.ReactNative#7994`](https://github.com/RocketChat/Rocket.Chat.ReactNative/pull/7994), [`BerriAI/litellm#44009`](https://github.com/BerriAI/litellm/pull/44009), [`asyncapi/studio#1391`](https://github.com/asyncapi/studio/pull/1391)
+### ðŸŒ Open Source Contributions (Merged PRs)
+- **Merged** Â· [`BerriAI/litellm#42887`](https://github.com/BerriAI/litellm/pull/42887) â€” `fix(llms): sanitize trailing slashes in provider get_complete_url`
+- **Merged** Â· [`accordproject/apap#357`](https://github.com/accordproject/apap/pull/357) â€” `fix(a2a): reject out-of-range int32 resource IDs and blank offset strings`
+- **Merged** Â· [`bilawalsidhu/gods-eye-view#722`](https://github.com/bilawalsidhu/gods-eye-view/pull/722) â€” `fix(live): return 502 and prevent caching on oversized track responses`
+- **Active Open PRs** Â· [`RocketChat/Rocket.Chat.ReactNative#7994`](https://github.com/RocketChat/Rocket.Chat.ReactNative/pull/7994), [`BerriAI/litellm#44009`](https://github.com/BerriAI/litellm/pull/44009), [`asyncapi/studio#1391`](https://github.com/asyncapi/studio/pull/1391)
 
 <div align="center">
   <a href="https://github.com/Raushankumar0720">
@@ -249,10 +249,10 @@
   <img src="assets/brand/divider.svg" width="100%" height="12" alt="Divider" />
 </p>
 
-## 🧩 Problem Solving & Algorithmic Rigor
+## ðŸ§© Problem Solving & Algorithmic Rigor
 
 <p align="center">
-  <b>Primary Language:</b> <code>C++</code> &nbsp;|&nbsp; <b>Platforms:</b> <code>LeetCode</code> &nbsp;•&nbsp; <code>GeeksforGeeks</code>
+  <b>Primary Language:</b> <code>C++</code> &nbsp;|&nbsp; <b>Platforms:</b> <code>LeetCode</code> &nbsp;â€¢&nbsp; <code>GeeksforGeeks</code>
 </p>
 
 <p align="center">
@@ -289,7 +289,7 @@ I create in-depth video walkthroughs explaining intuition, data structure select
   <img src="assets/brand/divider.svg" width="100%" height="12" alt="Divider" />
 </p>
 
-## 🐍 Contribution Grid Snake
+## ðŸ Contribution Grid Snake
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Raushankumar0720/Raushankumar0720/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake Animation" />
@@ -302,5 +302,5 @@ I create in-depth video walkthroughs explaining intuition, data structure select
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8E2DE2,50:4A00E0,100:3B82F6&height=130&section=footer&text=Thanks%20for%20visiting!%20%E2%80%A2%20Let's%20build%20something%20great.&fontSize=18&fontColor=ffffff&fontAlignY=65&animation=fadeIn" width="100%" alt="Footer Wave" />
   
-  <sub>Crafted with discipline, caffeine & clean code • © 2026 Raushan Kumar</sub>
+  <sub>Crafted with discipline, caffeine & clean code â€¢ Â© 2026 Raushan Kumar</sub>
 </div>
